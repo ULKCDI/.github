@@ -13,3 +13,4 @@ KCDI is part of the UofL Office of Research and Innovation and is directed by V.
 - [Center page](https://centers.louisville.edu/kentucky-center-digital-innovation)
 - [UofL launches Kentucky Center for Digital Innovation to advance research, education](https://www.uoflnews.com/section/science-and-tech/uofl-launches-kentucky-center-for-digital-innovation-to-advance-research-education/) (UofL News)
 - [KCDI on Hugging Face](https://huggingface.co/KCDI)
+- [KCDI on YouTube](https://www.youtube.com/@ULKCDI)
